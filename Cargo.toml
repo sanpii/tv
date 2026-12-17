@@ -9,7 +9,7 @@ axum = "0.8"
 envir = "1.0"
 hyper = "1.0"
 log = "0.4"
-maud = "0.27"
+maud = "0.28"
 serde_json = "1.0"
 thiserror = "2.0"
 
